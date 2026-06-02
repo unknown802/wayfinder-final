@@ -1,0 +1,249 @@
+/* =========================================================
+   RouteTesting.css
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+.rt-root {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 64px);
+  background: #08111e;
+  color: #e8f1fb;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+  margin: -24px;
+}
+
+.rt-navbar {
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  height: 56px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  background: #0e1c2f;
+  flex-shrink: 0;
+  z-index: 50;
+}
+
+.rt-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+.rt-brand-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 8px #10b981;
+}
+
+.rt-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.rt-sidebar {
+  width: 320px;
+  flex-shrink: 0;
+  background: #0e1c2f;
+  border-right: 1px solid rgba(255,255,255,0.07);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+}
+
+.rt-section {
+  padding: 1.2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.rt-section-title {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b8cb0;
+  margin: 0 0 1rem 0;
+}
+
+.rt-field {
+  margin-bottom: 1rem;
+}
+
+.rt-field label {
+  display: block;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.rt-field select {
+  width: 100%;
+  background: #1e293b;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #f1f5f9;
+  padding: 0.5rem;
+  border-radius: 0.4rem;
+  font-size: 0.85rem;
+  font-family: inherit;
+}
+
+.rt-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 0.4rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.rt-btn:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.rt-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.rt-btn-loading {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.rt-error {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #f87171;
+  border-radius: 0.4rem;
+  font-size: 0.8rem;
+}
+
+/* Debug Stats */
+.rt-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.rt-stat-box {
+  background: rgba(255,255,255,0.05);
+  padding: 0.75rem;
+  border-radius: 0.4rem;
+  text-align: center;
+}
+
+.rt-stat-val {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #f8fafc;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.rt-stat-lbl {
+  font-size: 0.65rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+  margin-top: 0.2rem;
+}
+
+/* Path List */
+.rt-path-list {
+  background: rgba(0,0,0,0.2);
+  padding: 0.75rem;
+  border-radius: 0.4rem;
+  margin-bottom: 1rem;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.rt-path-item {
+  font-size: 0.75rem;
+  color: #cbd5e1;
+  padding: 0.2rem 0;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.rt-path-idx {
+  color: #64748b;
+}
+
+/* JSON */
+.rt-json-view {
+  background: #020617;
+  padding: 0.75rem;
+  border-radius: 0.4rem;
+  border: 1px solid rgba(255,255,255,0.05);
+  overflow-x: auto;
+}
+
+.rt-json-view pre {
+  margin: 0;
+  font-size: 0.65rem;
+  color: #38bdf8;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Map Area */
+.rt-map-area {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: #060e1a;
+  cursor: grab;
+}
+
+.rt-map-area:active {
+  cursor: grabbing;
+}
+
+.rt-map-frame {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  overflow: hidden;
+}
+
+.rt-map-inner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 855px;
+  height: 1079px;
+  margin-top: -539.5px;
+  margin-left: -427.5px;
+  transform-origin: center center;
+  user-select: none;
+}
+
+.rt-campus-img {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  display: block;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.rt-svg-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+}

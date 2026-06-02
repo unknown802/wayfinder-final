@@ -1,0 +1,290 @@
+[
+  {
+    "id": "1ad30ae7-4458-4c71-b453-d9831083dfeb",
+    "name": "Kite Academic Block",
+    "x_coordinate": 430,
+    "y_coordinate": 860
+  },
+  {
+    "id": "b3f1fc7e-caf0-43f2-92d9-3ba3be2c94a4",
+    "name": "Kitchen",
+    "x_coordinate": 358,
+    "y_coordinate": 858
+  },
+  {
+    "id": "080a3cea-22fd-4ba0-9ca4-25c2af07a9d2",
+    "name": "EB Room",
+    "x_coordinate": 722,
+    "y_coordinate": 595
+  },
+  {
+    "id": "1ce5ef37-3ea4-44e5-bafc-8e0085ba9000",
+    "name": "Canteen",
+    "x_coordinate": 560,
+    "y_coordinate": 240
+  },
+  {
+    "id": "2ccb40dd-fc18-472d-b1e5-da83f02cb7b7",
+    "name": "Boys Hostel NMH",
+    "x_coordinate": 520,
+    "y_coordinate": 520
+  },
+  {
+    "id": "2d41af0f-2bc7-49f7-8dab-f5bc2dd19252",
+    "name": "IT Tower 2 Parking",
+    "x_coordinate": 420,
+    "y_coordinate": 1160
+  },
+  {
+    "id": "395ba1f6-1fa5-45ec-9329-aadf3a9d751f",
+    "name": "Kite Gym",
+    "x_coordinate": 640,
+    "y_coordinate": 860
+  },
+  {
+    "id": "58ca0d0c-8b22-48d0-80d4-926f2158564b",
+    "name": "Kite Lab",
+    "x_coordinate": 650,
+    "y_coordinate": 850
+  },
+  {
+    "id": "6e181574-8228-406e-93a9-d30cad70da47",
+    "name": "Parking Area",
+    "x_coordinate": 500,
+    "y_coordinate": 700
+  },
+  {
+    "id": "76fb6923-a112-4ce7-92c0-bd81bdbac108",
+    "name": "Gate 1",
+    "x_coordinate": 540,
+    "y_coordinate": 1460
+  },
+  {
+    "id": "9cb8eee6-0559-4488-84e3-d98559312c8f",
+    "name": "Volleyball Court",
+    "x_coordinate": 650,
+    "y_coordinate": 840
+  },
+  {
+    "id": "b4084697-3f39-4049-b4c5-8899687bc0cb",
+    "name": "Admin Block",
+    "x_coordinate": 520,
+    "y_coordinate": 1360
+  },
+  {
+    "id": "cd2a7ab3-3ee4-4a28-8167-9afa4bdd73cf",
+    "name": "Garden",
+    "x_coordinate": 780,
+    "y_coordinate": 660
+  },
+  {
+    "id": "cf44259e-65ad-419f-ba05-0205ad66a98f",
+    "name": "FSL",
+    "x_coordinate": 930,
+    "y_coordinate": 1280
+  },
+  {
+    "id": "1af1199c-66a8-4ab9-af6e-b850e08200f1",
+    "name": "Power House",
+    "x_coordinate": 600,
+    "y_coordinate": 1210
+  },
+  {
+    "id": "2cd2cd44-687b-41be-a447-cdce7221c332",
+    "name": "Gate 4",
+    "x_coordinate": 900,
+    "y_coordinate": 260
+  },
+  {
+    "id": "af29e26d-200e-484a-b10d-b554dbfb2f7a",
+    "name": "Gate 3",
+    "x_coordinate": 850,
+    "y_coordinate": 620
+  },
+  {
+    "id": "b80c8625-0bc6-452f-8905-b9214887b208",
+    "name": "Gate 5",
+    "x_coordinate": 540,
+    "y_coordinate": 1440
+  },
+  {
+    "id": "b823c945-944d-4c1b-afe3-703a491821b8",
+    "name": "Gate 2",
+    "x_coordinate": 760,
+    "y_coordinate": 980
+  },
+  {
+    "id": "5fad446f-c26c-4cfb-aaf2-6c00e5c1bb97",
+    "name": "KGISL",
+    "x_coordinate": 448,
+    "y_coordinate": 795
+  },
+  {
+    "id": "6436efbe-48be-48fe-bbf2-83081c464578",
+    "name": "KGISL Parking",
+    "x_coordinate": 306,
+    "y_coordinate": 472
+  },
+  {
+    "id": "e7b67eac-5539-427e-b94d-cd324f2ea834",
+    "name": "Kite Cafeteria",
+    "x_coordinate": 415,
+    "y_coordinate": 625
+  },
+  {
+    "id": "b9570a6b-c868-4c16-9ea5-38ae66678e50",
+    "name": "Health Science",
+    "x_coordinate": 645,
+    "y_coordinate": 302
+  },
+  {
+    "id": "673cfaac-de06-4537-af80-ecece181b173",
+    "name": "Nursing College",
+    "x_coordinate": 714,
+    "y_coordinate": 575
+  },
+  {
+    "id": "b53b3929-522d-400e-8697-ede3cfbe4cf4",
+    "name": "Nursing Hostel",
+    "x_coordinate": 525,
+    "y_coordinate": 297
+  },
+  {
+    "id": "d2f4a867-31da-40a9-b263-929421787d91",
+    "name": "Facilities Building",
+    "x_coordinate": 555,
+    "y_coordinate": 458
+  },
+  {
+    "id": "e2686a51-29fc-44ad-8871-e96b258aabaf",
+    "name": "Pump Room",
+    "x_coordinate": 495,
+    "y_coordinate": 638
+  },
+  {
+    "id": "4cb899c1-4fdc-4c97-899c-3978f8aedc15",
+    "name": "STP Area",
+    "x_coordinate": 175,
+    "y_coordinate": 258
+  },
+  {
+    "id": "a8fb5c26-c455-48ac-9895-cffc43b19b3f",
+    "name": "Ground",
+    "x_coordinate": 313,
+    "y_coordinate": 222
+  },
+  {
+    "id": "cc19ea64-3244-43e7-b7aa-d398e1ce357c",
+    "name": "Transformer",
+    "x_coordinate": 548,
+    "y_coordinate": 778
+  },
+  {
+    "id": "b9d01e16-b532-42b8-8bd0-c65eb3b1da68",
+    "name": "Guest House",
+    "x_coordinate": 328,
+    "y_coordinate": 745
+  },
+  {
+    "id": "a1c7e535-43f8-4f58-bf4a-3bafd1e75a34",
+    "name": "Ladies Hostel",
+    "x_coordinate": 328,
+    "y_coordinate": 800
+  },
+  {
+    "id": "f53d5a72-3cb2-46c4-9351-ecdceb79a7db",
+    "name": "KG College Of Arts And Science",
+    "x_coordinate": 420,
+    "y_coordinate": 820
+  },
+  {
+    "id": "faf7a885-2cba-4ec3-971b-857bb1f1e53f",
+    "name": "IT Parking",
+    "x_coordinate": 420,
+    "y_coordinate": 1020
+  },
+  {
+    "id": "fda2a29e-3ae1-4e1f-a3b8-1d3efe9db29b",
+    "name": "IT Tower GSS",
+    "x_coordinate": 420,
+    "y_coordinate": 1020
+  },
+  {
+    "id": "ff3bd9a7-7d81-45b7-80af-165755f33517",
+    "name": "Gas Room",
+    "x_coordinate": 720,
+    "y_coordinate": 850
+  },
+  {
+    "id": "1380403a-f162-4a2f-a042-42575ec617ca",
+    "name": "Main Entrance Gate",
+    "x_coordinate": 430,
+    "y_coordinate": 920
+  },
+  {
+    "id": "580d07fe-d1ba-4c73-aec8-a34990204f96",
+    "name": "Kite Academic Block & Lab",
+    "x_coordinate": 340,
+    "y_coordinate": 555
+  },
+  {
+    "id": "801b1661-0122-41a6-9e13-6e9bf2c17514",
+    "name": "IT Tower",
+    "x_coordinate": 362,
+    "y_coordinate": 645
+  },
+  {
+    "id": "73360790-a007-41e5-ac6c-dfd52bd836da",
+    "name": "Kite Gym & Volley Ball",
+    "x_coordinate": 492,
+    "y_coordinate": 535
+  },
+  {
+    "id": "7983feac-1bae-4412-a469-276ab3bf8e65",
+    "name": "GSS",
+    "x_coordinate": 600,
+    "y_coordinate": 510
+  },
+  {
+    "id": "19f4a654-ee42-4557-9ad9-1c69451d830f",
+    "name": "Boys Hostel (NMH)",
+    "x_coordinate": 372,
+    "y_coordinate": 347
+  },
+  {
+    "id": "edada0be-6236-4e75-954f-68c018fd3974",
+    "name": "Open Auditorium",
+    "x_coordinate": 200,
+    "y_coordinate": 458
+  },
+  {
+    "id": "f7913b7a-1f92-4305-a806-fe08194185f1",
+    "name": "Canteen Block",
+    "x_coordinate": 435,
+    "y_coordinate": 157
+  },
+  {
+    "id": "cda41037-5e72-4618-aad9-ff8ba425add5",
+    "name": "Parking Shed",
+    "x_coordinate": 278,
+    "y_coordinate": 102
+  },
+  {
+    "id": "ebbef96e-a7d4-410d-baea-129d0fcab742",
+    "name": "Dining Hall",
+    "x_coordinate": 305,
+    "y_coordinate": 858
+  },
+  {
+    "id": "d9b2fa27-c332-47c4-ab3e-821e190070f6",
+    "name": "Main Drinking Water Tank",
+    "x_coordinate": 568,
+    "y_coordinate": 752
+  },
+  {
+    "id": "00a02c94-1e36-463b-95dd-0b47a94fef36",
+    "name": "Space for KG Design",
+    "x_coordinate": 548,
+    "y_coordinate": 838
+  }
+]

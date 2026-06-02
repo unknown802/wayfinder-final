@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "name": "Main Entrance Gate",
+    "position": [
+      430,
+      920
+    ],
+    "category": "entry",
+    "description": "Primary entry/exit from Thudiyalur–Saravanampatti Road"
+  },
+  {
+    "id": 3,
+    "name": "KGISL",
+    "position": [
+      448,
+      795
+    ],
+    "category": "academic",
+    "description": "Main KGISL institution building"
+  },
+  {
+    "id": 4,
+    "name": "KGISL Parking",
+    "position": [
+      306,
+      472
+    ],
+    "category": "facility",
+    "description": "Multiple parking zones across campus"
+  },
+  {
+    "id": 5,
+    "name": "Kite Academic Block & Lab",
+    "position": [
+      340,
+      555
+    ],
+    "category": "academic",
+    "description": "Academic classrooms and laboratory spaces"
+  },
+  {
+    "id": 6,
+    "name": "IT Tower",
+    "position": [
+      362,
+      645
+    ],
+    "category": "academic",
+    "description": "IT department tower building"
+  },
+  {
+    "id": 7,
+    "name": "Kite Cafeteria",
+    "position": [
+      415,
+      625
+    ],
+    "category": "facility",
+    "description": "Student cafeteria and food court"
+  },
+  {
+    "id": 8,
+    "name": "Kite Gym & Volley Ball",
+    "position": [
+      492,
+      535
+    ],
+    "category": "facility",
+    "description": "Gymnasium and volleyball courts"
+  },
+  {
+    "id": 10,
+    "name": "GSS",
+    "position": [
+      600,
+      510
+    ],
+    "category": "facility",
+    "description": "General support services"
+  },
+  {
+    "id": 11,
+    "name": "Health Science",
+    "position": [
+      645,
+      302
+    ],
+    "category": "medical",
+    "description": "Health sciences department"
+  },
+  {
+    "id": 12,
+    "name": "Nursing College",
+    "position": [
+      714,
+      575
+    ],
+    "category": "academic",
+    "description": "Nursing college building with garden"
+  },
+  {
+    "id": 13,
+    "name": "Nursing Hostel",
+    "position": [
+      525,
+      297
+    ],
+    "category": "hostel",
+    "description": "Hostel for nursing college students"
+  },
+  {
+    "id": 14,
+    "name": "Boys Hostel (NMH)",
+    "position": [
+      372,
+      347
+    ],
+    "category": "hostel",
+    "description": "Boys hostel – NMH block"
+  },
+  {
+    "id": 15,
+    "name": "Open Auditorium",
+    "position": [
+      200,
+      458
+    ],
+    "category": "facility",
+    "description": "Open-air auditorium for events"
+  },
+  {
+    "id": 16,
+    "name": "Facilities Building",
+    "position": [
+      555,
+      458
+    ],
+    "category": "facility",
+    "description": "Central facilities and support building"
+  },
+  {
+    "id": 18,
+    "name": "Pump Room",
+    "position": [
+      495,
+      638
+    ],
+    "category": "facility",
+    "description": "Water pump station"
+  },
+  {
+    "id": 19,
+    "name": "STP Area",
+    "position": [
+      175,
+      258
+    ],
+    "category": "facility",
+    "description": "Sewage treatment plant"
+  },
+  {
+    "id": 20,
+    "name": "Canteen Block",
+    "position": [
+      435,
+      157
+    ],
+    "category": "facility",
+    "description": "Top campus canteen/block building"
+  },
+  {
+    "id": 21,
+    "name": "Parking Shed",
+    "position": [
+      278,
+      102
+    ],
+    "category": "facility",
+    "description": "Covered parking shed (upper campus)"
+  },
+  {
+    "id": 22,
+    "name": "Ground",
+    "position": [
+      313,
+      222
+    ],
+    "category": "facility",
+    "description": "Sports ground / open ground area"
+  },
+  {
+    "id": 27,
+    "name": "Transformer",
+    "position": [
+      548,
+      778
+    ],
+    "category": "facility",
+    "description": "Electrical transformer and power supply"
+  },
+  {
+    "id": 28,
+    "name": "Guest House",
+    "position": [
+      328,
+      745
+    ],
+    "category": "facility",
+    "description": "Guest accommodation"
+  },
+  {
+    "id": 29,
+    "name": "Ladies Hostel",
+    "position": [
+      328,
+      800
+    ],
+    "category": "hostel",
+    "description": "Ladies hostel block"
+  },
+  {
+    "id": 30,
+    "name": "Dining Hall",
+    "position": [
+      305,
+      858
+    ],
+    "category": "facility",
+    "description": "Main student dining hall"
+  },
+  {
+    "id": 31,
+    "name": "Kitchen",
+    "position": [
+      358,
+      858
+    ],
+    "category": "facility",
+    "description": "Campus kitchen facility"
+  },
+  {
+    "id": 32,
+    "name": "Main Drinking Water Tank",
+    "position": [
+      568,
+      752
+    ],
+    "category": "facility",
+    "description": "Primary campus water supply tank"
+  },
+  {
+    "id": 33,
+    "name": "EB Room",
+    "position": [
+      722,
+      595
+    ],
+    "category": "facility",
+    "description": "Electricity board room"
+  },
+  {
+    "id": 34,
+    "name": "Space for KG Design",
+    "position": [
+      548,
+      838
+    ],
+    "category": "facility",
+    "description": "Reserved space for KG design project"
+  }
+]
